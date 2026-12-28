@@ -14,6 +14,8 @@ Sou cofundador da Lunus, uma startup de educação, onde desenvolvo telas em Rea
 
 Lê documentos e canhotos escritos à mão, acha o que não bate e sugere o que fazer com a cobrança. Um segundo modelo de IA desconfia do primeiro, e quem decide é uma pessoa. Feito com Python e Gemini.
 
+<a href="https://github.com/LafuenteP/dossie-duplicata"><img src="Dossie%20com%20canhoto.png" width="600" alt="Dossiê com a sugestão de recusar, a quantidade que não bate e a foto do canhoto escrito à mão"></a>
+
 ### [Jujutsu RPG Companion](https://github.com/LafuenteP/jujutsu-rpg-companion)
 
 Site que minha mesa de RPG usa para jogar, com ficha digital, árvores de habilidades, tabuleiro e cenas ao vivo. Feito com React, Vite e Supabase.
