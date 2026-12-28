@@ -1,21 +1,25 @@
 # Lafuente Paulino
 
-Estudante de Ciência da Computação na UFC Quixadá, com formatura em 2027. Trabalho com front-end em React e estudo IA aplicada. Busco estágio ou vaga júnior.
+Estudante de Ciência da Computação na UFC Quixadá, com formatura em 2027. Trabalho com front-end em React e estudo IA aplicada. **Busco estágio ou vaga júnior.**
 
 Sou cofundador da Lunus, uma startup de educação, onde desenvolvo telas em React e React Native e APIs em Node e FastAPI.
 
-## Projetos
+<a href="https://www.linkedin.com/in/lafuentepaulino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:lafuentepsilva@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge" alt="E-mail"></a>
+<a href="https://jujutsu-sigma.vercel.app"><img src="https://img.shields.io/badge/Projeto_no_ar-20232A?style=for-the-badge" alt="Projeto no ar"></a>
 
-- **[Jujutsu RPG Companion](https://github.com/LafuenteP/jujutsu-rpg-companion)**: site que minha mesa de RPG usa para jogar, com ficha digital, tabuleiro e cenas ao vivo. React, Vite e Supabase. [Ver o site](https://jujutsu-sigma.vercel.app)
-- **[Sacramento RPG Companion](https://github.com/LafuenteP/sacramento-rpg-companion)**: meu primeiro projeto do tipo, com fichas em tempo real. HTML, CSS, JavaScript e Supabase.
-- **[TCC](https://github.com/LafuenteP/tcc-lafuente-paulino)**: classificação de radiografias de tórax com IA explicável. Python e PyTorch.
+## Projeto em destaque
+
+### [Jujutsu RPG Companion](https://github.com/LafuenteP/jujutsu-rpg-companion)
+
+Site que minha mesa de RPG usa para jogar, com ficha digital, árvores de habilidades, tabuleiro e cenas ao vivo. Feito com React, Vite e Supabase.
+
+<a href="https://github.com/LafuenteP/jujutsu-rpg-companion"><img src="https://raw.githubusercontent.com/LafuenteP/jujutsu-rpg-companion/main/docs/roleta.gif" width="600" alt="Roleta de técnicas do Jujutsu RPG Companion"></a>
+
+## Outro projeto
+
+**[Sacramento RPG Companion](https://github.com/LafuenteP/sacramento-rpg-companion)**: meu primeiro projeto do tipo, com fichas que o mestre acompanha em tempo real. Feito com HTML, CSS, JavaScript e Supabase.
 
 ## Tecnologias
 
-**Front-end:** React, React Native, TypeScript, JavaScript, HTML e CSS
-**Back-end:** Node.js, FastAPI, MongoDB e Supabase
-**IA e dados:** Python, PyTorch e scikit-learn
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/lafuentepaulino) · [lafuentepsilva@gmail.com](mailto:lafuentepsilva@gmail.com)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" height="36" alt="React" title="React"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="36" height="36" alt="HTML" title="HTML"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="36" height="36" alt="CSS" title="CSS"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" height="36" alt="FastAPI" title="FastAPI"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="36" height="36" alt="Supabase" title="Supabase"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="36" height="36" alt="PyTorch" title="PyTorch">
